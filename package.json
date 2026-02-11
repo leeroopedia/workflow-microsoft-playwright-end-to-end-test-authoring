@@ -1,0 +1,25 @@
+{
+  "name": "workflow-microsoft-playwright-end-to-end-test-authoring",
+  "version": "1.0.0",
+  "description": "Reference workflow for writing, configuring, and running cross-browser E2E tests with Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "e2e",
+    "end-to-end",
+    "cross-browser",
+    "automation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.50.0"
+  }
+}
